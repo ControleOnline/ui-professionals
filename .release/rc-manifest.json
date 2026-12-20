@@ -1,0 +1,18 @@
+{
+  "version": "1.0.35",
+  "rc": 1,
+  "branch": "rc/1.0.35-rc.1",
+  "baseMaster": "7e9aea62b8a2c49a2b68065e55216d8ce232c521",
+  "baseTag": "v1.0.34",
+  "tasks": [
+    7
+  ],
+  "taskRepository": "ControleOnline/ui-professionals",
+  "frozen": true,
+  "integrationOrder": [
+    { "task": 7, "branch": "task-7", "sha": "0167d3f6aa6f1d3765cf4006532eeea35223ab54", "resultSha": "deb607914bd18af0b834cf00c8e7453364595ab6" }
+  ],
+  "repositories": {
+    "ControleOnline/ui-professionals": "deb607914bd18af0b834cf00c8e7453364595ab6"
+  }
+}
